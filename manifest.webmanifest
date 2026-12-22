@@ -1,6 +1,6 @@
 {
-  "name": "Moje Zakupy",
-  "short_name": "Moje Zakupy",
+  "name": "Smart Shop",
+  "short_name": "Smart Shop",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
@@ -10,8 +10,7 @@
     {
       "src": "icon.svg",
       "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "any maskable"
+      "type": "image/svg+xml"
     }
   ]
 }
