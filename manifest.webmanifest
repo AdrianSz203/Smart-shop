@@ -1,16 +1,1 @@
-{
-  "name": "Smart Shop",
-  "short_name": "Smart Shop",
-  "start_url": "./",
-  "scope": "./",
-  "display": "standalone",
-  "background_color": "#f5f7f5",
-  "theme_color": "#289b2e",
-  "icons": [
-    {
-      "src": "icon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml"
-    }
-  ]
-}
+{"name": "Smart Shop", "short_name": "Smart Shop", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#07152d", "theme_color": "#07152d", "icons": [{"src": "./icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"}, {"src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}]}
